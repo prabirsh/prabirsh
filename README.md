@@ -2,6 +2,12 @@
   <img src="assets/hero.svg" width="100%" alt="Prabir Saha, Senior Bioinformatician in Bengaluru. A turning DNA helix, then sequencing reads align to a reference and a C>T variant is called." />
 </p>
 
+<h3 align="center">Prabir Saha · Senior Bioinformatician</h3>
+
+<p align="center">
+I build clinical NGS pipelines for cancer genomics in Bengaluru, India: tissue panels, whole exomes and cfDNA liquid biopsy. My work covers variant calling, variant interpretation, CNV calling and QC that a lab team can trust on real patient samples.
+</p>
+
 <p align="center">
   <a href="https://prabir-bioinfo.d2p29nu4f9dhq4.amplifyapp.com/"><b>Portfolio</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
