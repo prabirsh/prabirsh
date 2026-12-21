@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Prabir Saha, Senior Bioinformatician at Datar Cancer Genetics, Bengaluru. An animated genome browser: coverage rises, reads align and a C>T variant is called." />
+  <img src="assets/hero.svg" width="100%" alt="Prabir Saha, Senior Bioinformatician at Datar Cancer Genetics. An animated genome browser: coverage rises, reads align and a C>T variant is called." />
 </p>
 
 <p align="center">
