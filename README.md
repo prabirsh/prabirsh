@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Prabir Saha, Senior Bioinformatician in Bengaluru. A turning DNA helix, then sequencing reads align to a reference and a C>T variant is called." />
-</p>
-
-<h3 align="center">Prabir Saha · Senior Bioinformatician</h3>
-
-<p align="center">
-I build clinical NGS pipelines for cancer genomics in Bengaluru, India: tissue panels, whole exomes and cfDNA liquid biopsy. My work covers variant calling, variant interpretation, CNV calling and QC that a lab team can trust on real patient samples.
+  <img src="assets/hero.svg" width="100%" alt="Prabir Saha, Senior Bioinformatician at Datar Cancer Genetics, Bengaluru. An animated genome browser: coverage rises, reads align and a C>T variant is called." />
 </p>
 
 <p align="center">
@@ -18,15 +12,27 @@ I build clinical NGS pipelines for cancer genomics in Bengaluru, India: tissue p
 
 ## About
 
-I work on clinical NGS for cancer: tissue panels, whole exomes and cfDNA liquid biopsy. I'm a Senior Bioinformatician at Datar Cancer Genetics in Bengaluru. Before that I was a Senior Clinical Bioinformatician at 4baseCare.
+I'm a Senior Bioinformatician at Datar Cancer Genetics in Bengaluru, India, and before that I was a Senior Clinical Bioinformatician at 4baseCare. I build clinical NGS pipelines for cancer genomics: tissue panels, whole exomes and cfDNA liquid biopsy.
 
-Most of what I build sits between the sequencer and the signed report: Nextflow pipelines, variant calling and annotation, copy-number triage, and the QC checks that let a lab team trust a result.
+Most of my work sits between the sequencer and the signed report: Nextflow pipelines, variant calling and interpretation, CNV calling, and the QC checks that let a lab team trust a result on real patient samples.
+
+## A pipeline run, start to finish
 
 <p align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="Six animated pipeline steps: read quality, trimming, alignment, variant calling, copy number, classification." />
+  <img src="assets/pipeline-run.svg" width="100%" alt="An animated terminal running a clinical NGS pipeline in Nextflow, each step finishing in turn." />
+</p>
+
+<p align="center">
+  <img src="assets/algorithms.svg" width="100%" alt="Six animated pipeline algorithms: read quality, trimming, alignment, variant calling, copy number, classification." />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,php,js,html,css,postgres,sqlite,redis,docker,linux,git,github,aws,gcp&theme=light&perline=15" alt="Python, Bash, PHP, JavaScript, HTML, CSS, PostgreSQL, SQLite, Redis, Docker, Linux, Git, GitHub, AWS, Google Cloud" />
+</p>
 
 <p align="center">
   <img src="assets/skills.svg" width="100%" alt="Skills in clinical genomics, pipelines and tools, programming languages, data and infrastructure." />
@@ -34,10 +40,16 @@ Most of what I build sits between the sequencer and the signed report: Nextflow 
 
 ## Open-source work
 
-<a href="https://github.com/prabirsh/End2End-Clinical-NGS-nfPipeline"><img src="assets/project-end2end-clinical-ngs-nfpipeline.svg" width="100%" alt="End2End-Clinical-NGS-nfPipeline: FASTQ to a clinically actionable variant report." /></a>
-<a href="https://github.com/prabirsh/Targeted_RNA_Pipeline_nf"><img src="assets/project-targeted-rna-pipeline-nf.svg" width="100%" alt="Targeted_RNA_Pipeline_nf: one-command targeted RNA-seq for FFPE oncology samples." /></a>
-<a href="https://github.com/prabirsh/VarShift"><img src="assets/project-varshift.svg" width="100%" alt="VarShift: raw variants through annotation to interpretation." /></a>
-<a href="https://github.com/prabirsh/Open-Reading-Frame"><img src="assets/project-open-reading-frame.svg" width="100%" alt="Open-Reading-Frame: finds and scores ORFs on both strands, in all six frames." /></a>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/prabirsh/End2End-Clinical-NGS-nfPipeline"><img src="assets/project-end2end-clinical-ngs-nfpipeline.svg" width="100%" alt="End2End-Clinical-NGS-nfPipeline: FASTQ to a clinically actionable variant report." /></a></td>
+    <td width="50%"><a href="https://github.com/prabirsh/Targeted_RNA_Pipeline_nf"><img src="assets/project-targeted-rna-pipeline-nf.svg" width="100%" alt="Targeted_RNA_Pipeline_nf: one-command targeted RNA-seq for FFPE oncology samples." /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/prabirsh/VarShift"><img src="assets/project-varshift.svg" width="100%" alt="VarShift: takes raw variants through annotation to interpretation." /></a></td>
+    <td width="50%"><a href="https://github.com/prabirsh/Open-Reading-Frame"><img src="assets/project-open-reading-frame.svg" width="100%" alt="Open-Reading-Frame: finds and scores ORFs on both strands, in all six frames." /></a></td>
+  </tr>
+</table>
 
 Smaller tools: [FQCloudPorter](https://github.com/prabirsh/FQCloudPorter) uploads large FASTQ sets to Google Cloud Storage, [CloudCrawler](https://github.com/prabirsh/CloudCrawler) finds and copies sample files from S3, and [NetSpeedFox](https://github.com/prabirsh/NetSpeedFox) emails you when your internet slows down.
 
@@ -48,4 +60,4 @@ Smaller tools: [FQCloudPorter](https://github.com/prabirsh/FQCloudPorter) upload
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<sub>Fonts in the images: Space Grotesk and Inter, both under the SIL Open Font License (see assets/fonts).</sub>
+<sub>Fonts in the images: Space Grotesk and Inter, both under the SIL Open Font License (see assets/fonts). The genome browser and pipeline run are illustrations, not patient data.</sub>
