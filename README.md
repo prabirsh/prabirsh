@@ -16,6 +16,12 @@ I'm a Senior Bioinformatician at Datar Cancer Genetics in Bengaluru, India, and 
 
 Most of my work sits between the sequencer and the signed report: Nextflow pipelines, variant calling and interpretation, CNV calling, and the QC checks that let a lab team trust a result on real patient samples.
 
+## Career
+
+<p align="center">
+  <img src="assets/career.svg" width="100%" alt="Career shown as a genome-browser track. Education: B.Sc. Biotechnology 2016 to 2019, M.Sc. Bioinformatics 2019 to 2021. 4baseCare: Clinical Bioinformatics Intern, Associate Clinical Bioinformatician, Clinical Bioinformatician II, then Senior Clinical Bioinformatician, 2021 to 2026. Datar Cancer Genetics: Senior Bioinformatician since September 2026." />
+</p>
+
 ## A pipeline run, start to finish
 
 <p align="center">
@@ -55,8 +61,8 @@ Smaller tools: [FQCloudPorter](https://github.com/prabirsh/FQCloudPorter) upload
 
 ## Publications
 
-- **Hallmarks based stratification of locally advanced GBC according to response to first-line chemotherapy in advanced gallbladder cancer (GBC).** *J Clin Oncol* 44(19_suppl):309, 2026. [doi:10.1200/JCO.2026.44.19_suppl.309](https://doi.org/10.1200/JCO.2026.44.19_suppl.309)
-- **Clinical utility of NGS-based patient stratification for first-line chemotherapy in advanced gallbladder cancer.** *J Clin Oncol* 44(16_suppl):e16244, 2026. [doi:10.1200/JCO.2026.44.16_suppl.e16244](https://doi.org/10.1200/JCO.2026.44.16_suppl.e16244)
+- **Hallmarks based stratification of locally advanced GBC according to response to first-line chemotherapy in advanced gallbladder cancer (GBC).** J Clin Oncol 44(19_suppl):309, 2026. [doi:10.1200/JCO.2026.44.19_suppl.309](https://doi.org/10.1200/JCO.2026.44.19_suppl.309)
+- **Clinical utility of NGS-based patient stratification for first-line chemotherapy in advanced gallbladder cancer.** J Clin Oncol 44(16_suppl):e16244, 2026. [doi:10.1200/JCO.2026.44.16_suppl.e16244](https://doi.org/10.1200/JCO.2026.44.16_suppl.e16244)
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
