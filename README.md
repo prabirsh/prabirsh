@@ -12,7 +12,7 @@
 
 ## About
 
-I'm a Senior Bioinformatician at Datar Cancer Genetics in India, and before that I was a Senior Clinical Bioinformatician at 4baseCare. I build clinical NGS pipelines for cancer genomics: tissue panels, whole exomes and cfDNA liquid biopsy.
+I'm Prabir Saha, a Senior Bioinformatician at Datar Cancer Genetics in India, and before that I was a Senior Clinical Bioinformatician at 4baseCare. I build clinical NGS pipelines for cancer genomics: tissue panels, whole exomes and cfDNA liquid biopsy.
 
 Most of my work sits between the sequencer and the signed report: Nextflow pipelines, variant calling and interpretation, CNV calling, and the QC checks that let a lab team trust a result on real patient samples.
 
